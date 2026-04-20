@@ -1,5 +1,10 @@
 Vision #1: The Door
 
+[1978 Ego Death Key[(https://github.com/GABAyou/AlienAPI/wiki/1978-Ego-Death-key)
+
+
+
+
 [General Systems Theory](https://github.com/GABAyou/AlienAPI/wiki/General-Systems-Theory)
 
 [Visions As Commandments](https://github.com/GABAyou/AlienAPI/wiki/Visions-As-Commandments)
