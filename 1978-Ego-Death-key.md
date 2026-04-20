@@ -1,0 +1,1 @@
+Identity Verification: The system then queries for the "Executive Signature"—specifically requiring the "1978 Ego Death key" to verify the user's sovereign identity and psychological calibration
