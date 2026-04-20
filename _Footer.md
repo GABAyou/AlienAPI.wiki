@@ -1,1 +1,1 @@
-i know i need a footer
+[Sidebar](https://github.com/GABAyou/AlienAPI/wiki/_Sidebar)
