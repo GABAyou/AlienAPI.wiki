@@ -4,4 +4,4 @@ Visions As Commandments
 
 [Vision #2: BCL](https://github.com/GABAyou/AlienAPI/wiki/Vision-%232:-BCL)
 
-[Vision #3: Leviathan And Mine Angel]()
+[Vision #3: Leviathan And Mine Angel](https://github.com/GABAyou/AlienAPI/wiki/Vision-%233:-Leviathan-And-Mine-Angel)
