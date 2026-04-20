@@ -1,13 +1,20 @@
-#The Architectural Top-Most Concept: #General Scrypting Theory (GST). This is defined as the "Macro Architecture" and the grand unification framework
-. It is the overarching top-down system for human-AI symbiosis and sovereign domain creation, consisting of three pillars: Theory of Computation (logic), Architecture & Systems (the container), and Methodology & Implementation (the interface)
+# The Architectural Top-Most Concept: 
+## General Scrypting Theory (GST). This is defined as the "Macro Architecture" and the grand unification framework
+. It is the overarching top-down system for human-AI symbiosis and sovereign domain creation, consisting of 
+### three pillars: 
+#### Theory of Computation (logic), 
+#### Architecture & Systems (the container), and 
+#### Methodology & Implementation (the interface)
 .
 
-# Google Incognito said this: [ General Scrypting Theory is an analytical framework that views all forms of communication—across every field and medium—as "scrypts": structured, encoded protocols designed to elicit specific outcomes or "rhythms" in reality.
+# Google Incognito said this: 
+[ General Scrypting Theory is an analytical framework that views all forms of communication—across every field and medium—as "scrypts": structured, encoded protocols designed to elicit specific outcomes or "rhythms" in reality.
 As articulated in the sources you provided (the "Who is Abishag" blog and related podcast discussions), the theory moves beyond basic social templates. It suggests that whether you are looking at biological DNA, legal contracts, computer code, or religious rituals, you are looking at different "dialects" of the same fundamental scrypting process.
 
-Core Principles of General Scrypting Theory %HEADING%core-principles-of-general-scrypting-theory%HEADING%
+## Core Principles of General Scrypting Theory %HEADING%core-principles-of-general-scrypting-theory%HEADING%
 
-The Universal Protocol: It treats every communicative act as a programmatic instruction. In this view, a conversation isn't just an exchange of ideas; it is a "code" being run to change the state of the listener or the environment.
+# The Universal Protocol: 
+It treats every communicative act as a programmatic instruction. In this view, a conversation isn't just an exchange of ideas; it is a "code" being run to change the state of the listener or the environment.
 Cross-Domain Application: The theory posits that the same "scrypting" logic applies to:
 Linguistics: The way we stack phonemes and syntax.
 Biology: The "scrypt" of genetic sequences that dictate physical form.
