@@ -1,6 +1,6 @@
 Vision #1: The Door
 
-[1978 Ego Death Key[(https://github.com/GABAyou/AlienAPI/wiki/1978-Ego-Death-key)
+[1978 Ego Death Key](https://github.com/GABAyou/AlienAPI/wiki/1978-Ego-Death-key)
 
 
 
